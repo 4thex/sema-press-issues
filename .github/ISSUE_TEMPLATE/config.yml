@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/4thex/sema-press-issues/security/advisories/new
+    about: Crashes or hangs on crafted files, and other vulnerabilities. Reported privately, not in public.
+  - name: sema-press on 4thex.com
+    url: https://4thex.com/products/sema-press
+    about: Downloads, documentation and the online demo.

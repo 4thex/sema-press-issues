@@ -1,0 +1,68 @@
+name: Bug report
+description: sema-press does something wrong, fails, or gives an unexpected result.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Don't paste real data, personal or confidential information, or your license file. If a file triggers the bug, reduce it to a small made-up sample.
+        A crash or hang on a crafted file is a security problem: [report it privately](https://github.com/4thex/sema-press-issues/security/advisories/new) instead.
+  - type: input
+    id: version
+    attributes:
+      label: sema-press version
+      description: The output of `sema-press --version`.
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows x86_64
+        - Linux x86_64
+        - Linux arm64
+        - macOS arm64
+        - Online demo on 4thex.com
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: command
+    attributes:
+      label: Command
+      options:
+        - compress
+        - decompress
+        - query
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The exact command you ran, and the error or output you got.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample input
+      description: The smallest made-up input that shows the problem, if you have one. No real data.
+      render: json
+  - type: checkboxes
+    id: no-data
+    attributes:
+      label: Confirmation
+      options:
+        - label: This issue contains no real, personal or confidential data.
+          required: true
